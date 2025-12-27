@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a;
+    cin >> a;  
+    int limit = a;
+    if(a % 2 != 0)
+    {
+       limit = a - 1;
+    }
+
+    for (int i = 1; i <= limit; i += 2) {
+        cout << i;
+        if (i + 2 <= limit) cout << ", ";
+    }
+    return 0;
+}
